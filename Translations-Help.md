@@ -8,9 +8,18 @@ There a 3 separate applications in the Einsteinium package needing translations.
 If you have a translation to submit a pull request from a GitHub fork of Einsteinium is preferred, however if you don't have a github account you may contact me to arrange another way to submit them.
 
 ## Instructions (TODO)
-<p>-Forking Einsteinium
-<p>-Translating with CatKeysEditor
-<p>-Pull Request
+###Forking Einsteinium
+If you have a GitHub account you can fork Einstenium here to test your changes and make it easy to submit your catkey files:
+<https://github.com/Perelandra0x309/einsteinium>
+Please create a branch in your fork to save all changes, that makes it easier when creating a pull request later.
+
+###Translating with CatKeysEditor
+Copy each en.catkeys file to a new file with the correct local identifyer- for example fr.catkeys
+Open the newly created file with CatKeysEditor which is available on HaikuDepot.  (Note I have a fork of CatKeysEditor which fixes a bug with the "Hide translated" filter)
+Go through each line and type the translation in the right text area.
+
+###Pull Request
+Once you are done with creating the new catkeys files, commit your changes to your branch, push the branch back to GitHub and create a pull request for me.
 
 ## Resources (TODO)
 
