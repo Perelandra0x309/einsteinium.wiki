@@ -1,13 +1,13 @@
 ## Translations Needed
 Einsteinium has been localized since version 1.3.1.  Any help adding new translations (or correcting current ones) is greatly appreciated!
 There a 3 separate applications in the Einsteinium package needing translations.  The catkeys files can be found here:
-<https://github.com/Perelandra0x309/einsteinium/tree/master/src/Daemon/locales>
-<https://github.com/Perelandra0x309/einsteinium/tree/master/src/Launcher/locales>
-<https://github.com/Perelandra0x309/einsteinium/tree/master/src/Preferences/locales>
+<https://github.com/Perelandra0x309/einsteinium/tree/v1.3.2/src/Daemon/locales>
+<https://github.com/Perelandra0x309/einsteinium/tree/v1.3.2/src/Launcher/locales>
+<https://github.com/Perelandra0x309/einsteinium/tree/v1.3.2/src/Preferences/locales>
 
 If you have a translation to submit a pull request from a GitHub fork of Einsteinium is preferred, however if you don't have a github account you may contact me to arrange another way to submit them.
 
-## Instructions (TODO)
+## Instructions
 ###Forking Einsteinium
 If you have a GitHub account you can fork Einstenium here to test your changes and make it easy to submit your catkey files:
 <https://github.com/Perelandra0x309/einsteinium>
