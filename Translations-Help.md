@@ -23,9 +23,11 @@ Once you are done with creating the new catkeys files, commit your changes to yo
 
 ## Resources
 How to create a fork, make changes and create a pull request:
-<https://www.haiku-os.org/blog/humdinger/2016-05-28_contributing_pull_requests>
+<p><https://www.haiku-os.org/blog/humdinger/2016-05-28_contributing_pull_requests>
 
 <p>Similar instructions from the Haikuports wiki:
-<https://github.com/haikuports/haikuports/wiki/DevelopmentModel>
+<p><https://github.com/haikuports/haikuports/wiki/DevelopmentModel>
 
-## Credits (TODO)
+## Credits
+@humdingerb for tutorials, code examples and inspiration
+@puckipeida for writing CatKeysEditor
