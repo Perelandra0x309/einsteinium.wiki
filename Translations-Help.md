@@ -29,5 +29,5 @@ How to create a fork, make changes and create a pull request:
 <p><https://github.com/haikuports/haikuports/wiki/DevelopmentModel>
 
 ## Credits
-@humdingerb for tutorials, code examples and inspiration
-@puckipeida for writing CatKeysEditor
+<@humdingerb> for tutorials, code examples and inspiration
+<p><@puckipeida> for writing CatKeysEditor
