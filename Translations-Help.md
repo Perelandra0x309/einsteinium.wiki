@@ -10,7 +10,7 @@ If you have a translation to submit a pull request from a GitHub fork of Einstei
 ## Instructions
 ### Forking Einsteinium<br>
 If you have a GitHub account you can fork Einstenium here to test your changes and make it easy to submit your catkey files:
-<p><https://github.com/Perelandra0x309/einsteinium>
+<p><a href="https://github.com/Perelandra0x309/einsteinium">https://github.com/Perelandra0x309/einsteinium</a>
 <p>Please create a branch in your fork to save all changes, that makes it easier when creating a pull request later.
 
 ### Translating with CatKeysEditor<br>
